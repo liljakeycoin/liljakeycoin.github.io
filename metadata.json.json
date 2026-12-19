@@ -1,0 +1,21 @@
+{
+  "name": "LILJAKEYCOIN",
+  "symbol": "LILJAKEY",
+  "description": "Small fan. Big energy. A Solana meme token founded by Rachelle Rowe, inspired by Lil Jakey, her beloved portable fan and everyday companion who even had his own lost-and-found name tag. Created to keep his memory alive.",
+  "image": "https://liljakeycoin.github.io/logo.png",
+  "external_url": "https://liljakeycoin.github.io/",
+  "extensions": {
+    "website": "https://liljakeycoin.github.io/",
+    "twitter": "https://x.com/liljakeycoin"
+  },
+  "seller_fee_basis_points": 0,
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://liljakeycoin.github.io/logo.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
